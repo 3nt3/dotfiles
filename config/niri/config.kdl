@@ -662,10 +662,13 @@ overview {
 }
 
 
-// window-rule {
-//   match app-id="^(kitty|cinny|signal)$"
-//   opacity 0.8
-// }
+// Blur behind kitty (transparency comes from kitty's background_opacity)
+window-rule {
+    match app-id="^kitty$"
+    background-effect {
+        blur true
+    }
+}
 
 // Add to the end of ~/.config/niri/config.kdl
 include "dms/colors.kdl"
