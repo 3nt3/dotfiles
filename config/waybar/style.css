@@ -117,3 +117,21 @@ tooltip label {
 #tray > .needs-attention {
     -gtk-icon-effect: highlight;
 }
+
+#custom-wolt {
+    background: @surface;
+    color: @fg;
+    border: 1px solid @line;
+    border-radius: 4px;
+    padding: 0 9px;
+    margin: 4px 6px;
+}
+
+#custom-wolt.onway   { border-color: #6f9468; }
+#custom-wolt.cooking { border-color: #8a7440; }
+#custom-wolt.late,
+#custom-wolt.error   { border-color: @oxblood; }
+
+#custom-wolt:hover {
+    background: @line;
+}

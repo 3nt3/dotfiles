@@ -18,6 +18,7 @@
   ],
   "modules-right": [
     "disk",
+    "custom/wolt",
     "custom/balance",
     "backlight",
     "network",
@@ -83,6 +84,14 @@
     "path": "/",
     "format": "<span color='#8f9a85'>disk</span> {free}",
     "tooltip-format": "{used} used of {total} ({percentage_used}%)"
+  },
+
+  "custom/wolt": {
+    "exec": "/home/ente/.config/waybar/wolt.py",
+    "return-type": "json",
+    "restart-interval": 10,
+    "hide-empty-text": true,
+    "on-click": "/home/ente/.config/waybar/wolt.py open"
   },
 
   "custom/balance": {

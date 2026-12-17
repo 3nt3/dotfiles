@@ -112,7 +112,8 @@ autocmd("FileType", {
         "c"
     },
     callback = function()
-        vim.treesitter.start()
+        -- skip silently if the parser for this language isn't installed
+        if not pcall(vim.treesitter.start) then return end
         vim.wo.foldexpr = 'v:lua.vim.treesitter.foldexpr()'
 
         -- vim.wo.foldmethod = 'expr'

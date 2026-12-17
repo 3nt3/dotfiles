@@ -39,6 +39,8 @@ return {
     branch = "main",
     config = function(_, opts)
         require("nvim-treesitter").setup(opts)
+        -- main branch ignores ensure_installed; install missing ones (no-op if present)
+        require("nvim-treesitter").install(opts.ensure_installed)
     end,
     opts = {
         ensure_installed = {
